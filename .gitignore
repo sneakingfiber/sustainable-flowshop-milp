@@ -1,0 +1,16 @@
+# Local DB credentials / driver paths
+src/db_config.m
+
+# MATLAB artifacts
+*.asv
+*.mat
+*.mex*
+slprj/
+codegen/
+
+# Generated output
+Optimized_Batch_Sequence.csv
+
+# OS
+.DS_Store
+Thumbs.db

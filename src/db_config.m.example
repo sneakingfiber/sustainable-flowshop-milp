@@ -1,0 +1,18 @@
+function cfg = db_config()
+% DB_CONFIG Local database settings for milp_flowshop_scheduling.m
+%
+% Copy this file to src/db_config.m and fill in your own values.
+% db_config.m is listed in .gitignore so credentials stay out of the repo.
+
+cfg.vendor     = 'MySQL';
+cfg.server     = 'localhost';
+cfg.port       = 3306;
+cfg.dbName     = 'industrialAutomation';
+cfg.username   = 'root';
+cfg.password   = 'CHANGE_ME';
+
+% Absolute path to the MySQL JDBC driver jar, e.g.
+%   Windows: 'C:\MATLAB\drivers\mysql-connector-j-9.7.0.jar'
+%   macOS:   '/Users/<you>/MATLAB/mysql-connector-j-9.7.0.jar'
+cfg.jdbcDriver = 'CHANGE_ME/mysql-connector-j-9.7.0.jar';
+end
